@@ -1,5 +1,5 @@
-COLLECTION_TYPE|WEBSAFE_TITLE|COLLECTION_NAME|NAME
-|---|---|--|---|
+|COLLECTION_TYPE|WEBSAFE_TITLE|COLLECTION_NAME|NAME|
+|---|---|---|---|
 GROUP|youview-collections|Collections|YOUVIEW
 SIMPLE|most-popular|Most Popular|YOUVIEW
 SIMPLE|recommendations|Recommendations|YOUVIEW
