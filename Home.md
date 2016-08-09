@@ -1,5 +1,7 @@
 # Welcome to the openC4 wiki!
 
+A javascript SDK for the Channel 4 PMLSD (Programme Metadata Library Services for Devices) API
+
 ### JS
 
 * [api.js](https://raw.githubusercontent.com/Mermade/openC4/master/c4Api/c4Api.js)
